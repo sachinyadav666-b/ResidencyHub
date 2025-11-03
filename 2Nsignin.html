@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In Page of Netflix</title>
+    <style>
+                * {
+            padding: 0;
+            margin: 0;
+            font-family: cursive;
+        }
+
+        body {
+            color: white;
+            background-color: black;
+        }
+
+        h2{
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        h2 .img{
+            width: 5rem;
+        }
+        .main {
+            /* background-image: url(assets/imgs/Netflix-Hintergrund.webp); */
+            background-size: max(1200px, 100vw);
+            background-position: center center;
+            background-repeat: no-repeat;
+            position: relative;
+            max-width: 400px;
+            /* height: 70px; */
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            justify-content: space-between;
+            /* align-items: center; */
+            flex-direction: column;
+            gap: 2rem;
+            border: 2px solid white;
+            padding: 4rem;
+        }
+        
+        .main> :nth-child(2){
+            font-size: 1.8rem;
+        }
+        .main> :nth-child(4){
+            text-align: center;
+            font-size: 1.2rem;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        form input{
+            height: 50px;
+            color: #050505;
+            padding-left: 0.8rem;
+            /* background-color: gray; */
+            opacity: 0.8;
+            border-radius: 5px;
+            border: 2px solid white;
+        }
+
+        form button{
+            height: 35px;
+            color: white;
+            font-size: 1rem;
+            padding-left: 0.8rem;
+            background-color: navy;
+            border-radius: 5px;
+            border: none;
+        }
+
+        form span{
+            text-align: center;
+        }
+        form> :nth-child(5){
+            color: #000;
+            background-color: gainsboro;
+        }
+        footer span{
+            padding: 20px;
+            margin: 0;
+            display: block;
+            text-align: center;
+        }
+        .footer{
+            color: white;
+            max-width: 70vw;
+            margin: auto;
+            padding: 34px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
+
+        .footer-items{
+            display: flex;
+            flex-direction: column;
+            gap: 23px;
+        }
+        .footer-items a{
+            text-decoration: none;
+            color: white;
+        }
+        .seperation {
+            height: 3px;
+            background-color: gray;
+        }
+    </style>
+</head>
+<body>
+     <div class="main">
+            <h2><img src="https://i.pinimg.com/736x/72/bf/ba/72bfba23712fc6be3134f6b28c346de7.jpg" alt="" height="30rem">
+            <span>RESIDENTIAL HUB</span>
+            </h2>
+            <span>Sign In</span>
+            <form action="">
+                <input type="email" placeholder="Email or mobile number" required>
+                <input type="password" placeholder="password" required>
+                <button>Sign In</button>
+                <span>OR</span>
+                <button>Use a Sign-in code</button>
+            </form>
+            <span><a href="" style="color: aliceblue;">Forgot password?</a></span>
+            <div>
+                <input type="checkbox">
+                <span>Remember me</span>
+            </div>
+            <span>New on Residential Hub? Sign up now.</span>
+            <p>This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="">Learn more.</a></p>
+     </div>
+     <br>
+     <div class="seperation"></div>
+     <footer>
+        
+            
+</body>
+</html>

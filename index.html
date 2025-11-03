@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Residential hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <style>
+        * {
+            margin: 0;
+            margin-inline: ;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: cursive;
+        }
+
+        body{
+            position: relative;
+        }
+
+        form input {
+            width: 100vw;
+            margin: 0.5rem;
+            padding: 0.5rem;
+            /* padding-left: 1rem; */
+            color: rgb(12, 14, 14);
+            background-color: #ccc;
+            border: 1px solid grey;
+            border-radius: 10px;
+            /* position: sticky; */
+        }
+
+        form i {
+            width: 2rem;
+            height: 1.5rem;
+            /* border: 1px solid; */
+            position: absolute;
+            margin-top: 1.5rem;
+            margin-left: 90%;
+            font-size: ;
+
+        }
+        input[type=search] {
+            width: 93vw;
+            box-sizing: border-box;
+            /* border: 1px solid ; */
+            border-radius: 2rem;
+            font-size: 16px;
+            background-color: #ccc;
+            /* background-image: url('searchicon.png'); */
+            background-position: 10px 10px;
+            background-repeat: no-repeat;
+            padding: 12px;
+        }
+
+        ::placeholder {
+            color: gray;
+            padding-left: rem;
+        }
+
+        .option {
+            padding: 1rem;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .option span {
+            min-width: 5rem;
+            text-align: center;
+            font-size: 4vmin;
+            color: rgb(58, 54, 54);
+            /*  */
+        }
+
+        .option span:hover {
+            border-bottom: 2px solid black;
+            font-weight: 900;
+        }
+
+        h4 {
+            padding: 0.5rem;
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        .main {
+            margin: 0.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @media (width >= 550px) {
+            .main {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 1rem;
+                margin: 1rem;
+
+            }
+
+            .main .box {
+                width: 50vw;
+            }
+        }
+
+        .main .box {
+            width: ;
+            height: 45vh;
+            /* border: 1px solid; */
+            overflow: hidden;
+        }
+
+        .box img {
+            width: 93vw;
+            height: 25vh;
+            border-radius: 10px;
+        }
+
+        .box h3 {
+
+        }
+
+        .box p {
+            padding: 1rem;
+            text-align: center;
+
+        }
+
+        .fixed{
+            width: 97vw;
+            padding: 0.3rem;
+            background-color: #ccc;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            position: absolute;
+            bottom: 0;
+            border-top: 2px solid
+
+        }
+
+        .fixed .bx{
+            font-size: 0.7rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .bx i{
+            font-size: 25px;
+        }
+
+        .seperation {
+            height: 5px;
+            background-color: gray;
+        }
+
+
+
+        footer span {
+            padding: 20px;
+            margin: 0;
+            display: block;
+            text-align: center;
+        }
+
+        .footer {
+            color: black;
+            max-width: 70vw;
+            margin: auto;
+            padding: 34px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .footer-items {
+            display: flex;
+            flex-direction: column;
+            gap: 23px;
+        }
+
+        .footer-items a {
+            /* text-decoration: none; */
+            color: black;
+        }
+        .fixed{
+            position: fixed;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <i class="ri-search-line"></i>
+        <input type="search" name="" id="" placeholder="Type-location">
+    </form>
+    <div class="seperation"></div>
+    <div class="option">
+        <span>Near Me</span>
+        <span> City</span>
+        <span>Popular</span>
+        <span>Featured</span>
+
+    </div>
+    <h4>Available rooms near you</h4>
+
+    <div class="main">
+        <div class="box">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2021/11/JR/GP/OE/54464302/simple-bedroom-interior-designing-500x500.jpeg"
+                alt="">
+            <h3>&#8377;1,800/per month</h3>
+            <span>1 Room <br>with attached bathroom</span>
+            <p>For owner details <a href="room.html">click here</a></p>
+        </div>
+        <div class="box">
+            <img src="https://s3.ap-south-1.amazonaws.com/www.cimg.in/images/2018/02/03/17/145081548_15176279435_large.jpg"
+                alt="">
+            <h3>&#8377;2,500/per month</h3>
+            <span>1 Room <br>with attached bathroom <br>
+                & kitchen</span>
+            <p>For owner details <a href="">click here</a></p>
+        </div>
+        <div class="box">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0O6SAJiBImvuLqf_IOtdnqPEKWzc0HutQ5Q&s" alt="">
+            <h3>&#8377;2,000/per month</h3>
+            <span>1 Room <br>with attached bathroom <br>
+                & kitchen</span>
+            <p>For owner details <a href="">click here</a></p>
+
+        </div>
+        <div class="box">
+            <img src="https://cdn.venuelook.com/uploads/space_21867/1578308719_595x400.png" alt="">
+            <h3>&#8377;4,000/per month</h3>
+            <span>1 hall <br>with bathroom <br>
+            </span>
+            <p>For owner details <a href="">click here</a></p>
+        </div>
+    </div>
+
+    </div>
+
+    
+
+    </div>
+    <div class="seperation"></div>
+    <footer>
+        <span>Questions? Call 000-800-919-1694</span>
+        <div class="footer">
+            <div class="footer-items">
+                <a href="">Faq</a>
+                <a href="">Invester </a>
+
+            </div>
+            <div class="footer-items">
+                <a href="">Help Centre</a>
+                <a href="">Media Centre</a>
+
+            </div>
+            <div class="footer-items">
+                <a href="">Faq</a>
+                <a href="">Invester </a>
+
+            </div>
+            <div class="footer-items">
+                <a href="">Help Centre</a>
+                <a href="">Media Centre</a>
+
+            </div>
+        </div>
+    </footer>
+
+    <div class="fixed">
+        <div class="bx">
+            <i class="ri-home-8-line"></i>
+            <span>home</span>
+        </div>
+        <div class="bx">
+            <i class="ri-user-location-line"></i>
+            <span>Owner</span>
+        </div>
+        <div class="bx">
+            <i class="ri-notification-2-line"></i>
+            <span>Notification</span>
+        </div>
+        <div class="bx">
+            <i class="ri-account-circle-line"></i>
+            <span><a href="2Nsignin.html">Me</a></span>
+        </div>
+
+</body>
+
+</html>
